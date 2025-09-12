@@ -32,8 +32,7 @@
 10. Click Reconnect
 11. The device should connect again
 
-## File Operations
-
+## File Operations Testing
 1. Click Open
 2. Create a new folder with the **+ Folder button**
 3. Rename the folder using the **Rename button**
@@ -42,6 +41,9 @@
 
 # Web Workflow
 
+## Connection Testing
+1. Make sure the web workflow device is set up to connect (see [Learn Guide](https://learn.adafruit.com/getting-started-with-web-workflow-using-the-code-editor/device-setup)).
+2. Start with a clean page load.
 
 
 
