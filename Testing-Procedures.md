@@ -3,9 +3,10 @@
 2. Clear all bluetooth devices from OS by opening bluetooth settings, finding any CircuitPython device and removing/forgetting it.
 3. Clear all bluetooth devices from Chrome by visiting chrome://bluetooth-internals/#devices
 4. Click the Start Scan
-5. For each device starting with CIRCUITPY:
-  a. Click Inspect
-  b. Click Forget
+5. **[TODO]** The next step doesn't currently work in Chrome
+6. For each device starting with CIRCUITPY:
+   - Click Inspect
+   - Click Forget
 
 # All Workflows
 
