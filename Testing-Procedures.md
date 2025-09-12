@@ -20,12 +20,24 @@
 # Bluetooth Workflow
 
 ## Connection Testing
-1. Start with a clean page load.
-2. If the connection dialog is not shown, click connect.
-3. Click **Bluetooth**
-4. Click Request Bluetooth Device
+1. Make sure the bluetooth device is in Bluetooth mode by pressing reset while the neopixel flashes blue.
+2. Start with a clean page load.
+3. If the connection dialog is not shown, click connect.
+4. Click **Bluetooth**
+5. Click Request Bluetooth Device
+6. The device should connect and the connect dialog dismissed
+7. Make sure the connect button changes to disconnect
+8. Click disconnect and the device should disconnect
+9. Click connect, then Bluetooth
+10. Click Reconnect
+11. The device should connect again
 
 ## File Operations
+
+1. Click Open
+2. Create a new folder with the **+ Folder button**
+3. Rename the folder using the **Rename button**
+4. Enter into the folder by selecting the folder and clicking **Open**
 
 
 # Web Workflow
