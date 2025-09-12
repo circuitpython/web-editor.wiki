@@ -17,9 +17,9 @@
 4. Try typing in the Code Editor
 5.
 
-# Bluetooth Workflow
+# Bluetooth Workflow Testing
 
-## Connection Testing
+## Connection
 1. Make sure the bluetooth device is in Bluetooth mode by pressing reset while the neopixel flashes blue.
 2. Start with a clean page load.
 3. If the connection dialog is not shown, click connect.
@@ -39,13 +39,29 @@
 4. Enter into the folder by selecting the folder and clicking **Open**
 
 
-# Web Workflow
+# Web Workflow Testing
 
-## Connection Testing
+## Connection from Website
 1. Make sure the web workflow device is set up to connect (see [Learn Guide](https://learn.adafruit.com/getting-started-with-web-workflow-using-the-code-editor/device-setup)).
 2. Start with a clean page load.
+3. If the connection dialog is not shown, click connect.
+4. Click **WiFi**
 
+## Connection from Device
 
-
+## File Operations Testing
 
 # USB Workflow
+
+## Device with Built-in USB
+Use a device such as the ESP32-S2 or ESP32-S3
+
+### Connection through FSAPI for File Ops
+Devices with built-in USB use the FileSystem API.
+
+## Device without Built-in USB
+
+Use a device such as the ESP32 or ESP32-C6
+
+### Connection using Serial for File Ops
+Devices without built-in USB use serial to send/receive files.
