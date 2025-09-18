@@ -59,9 +59,47 @@ Use a device such as the ESP32-S2 or ESP32-S3
 ### Connection through FSAPI for File Ops
 Devices with built-in USB use the FileSystem API.
 
+1. Make sure the USB device is connected and running CircuitPython.
+2. Start with a clean page load.
+3. If the connection dialog is not shown, click connect.
+4. Click **USB**
+5. Click **Connect to Device**
+6. Click off the window or hit cancel
+7. An error should appear that no Serial Port was selected.
+8. Click Click **Connect to Device** again
+9. This time, select the serial port of the device you want to test and click **Connect**
+10. If you have previously selected a folder on a device, there will be a button that says something like "Use CIRCUITPY"
+11. Click **Select a Different Folder**
+12. Select the root of the device and click Select or OK
+13. Click the **Use &lt;location&gt;** button
+14. The dialog should automatically be dismissed
+15. Make sure the connect button changes to disconnect
+16. Click **disconnect** and the device should disconnect
+17. Click **connect**, then **USB**, then **Connect to Device**, then **Use &lt;location&gt;**
+18. The device should connect again
+
 ## Device without Built-in USB
 
 Use a device such as the ESP32 or ESP32-C6
 
 ### Connection using Serial for File Ops
 Devices without built-in USB use serial to send/receive files.
+
+1. Make sure the USB device is connected and running CircuitPython.
+2. Start with a clean page load.
+3. If the connection dialog is not shown, click connect.
+4. Click **USB**
+5. Click **Connect to Device**
+6. Click off the window or hit cancel
+7. An error should appear that no Serial Port was selected.
+8. Click Click **Connect to Device** again
+9. This time, select the serial port of the device you want to test and click **Connect**
+10. The dialog should automatically be dismissed
+11. Make sure the connect button changes to disconnect
+12. Click **disconnect** and the device should disconnect
+13. Click **connect**, then **USB**, then **Connect to Device**
+14. The device should connect again
+
+## File Ops
+
+## Serial
