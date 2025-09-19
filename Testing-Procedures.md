@@ -41,12 +41,12 @@ These should be tested in each workflow
 
 To Add for Testing:
 Upload Folder
-Download Selected File
 Download Current Folder (Root)
 Download Current Folder (Subfolder)
 Download Selected Folder
 Delete Folder
 Open File
+Selecting Multiple Items
 Buttons Changing when selecting different things
 
 
