@@ -1,10 +1,10 @@
 # Preparation
 1. Open the browser and navigate to code.circuitpython.org (or similar if testing locally/beta)
-2. Clear all bluetooth devices from OS by opening bluetooth settings, finding any CircuitPython device and removing/forgetting it.
-3. Clear all bluetooth devices from Chrome by visiting chrome://bluetooth-internals/#devices
-4. Click the Start Scan
-5. **[TODO]** The next step doesn't currently work in Chrome
-6. For each device starting with CIRCUITPY:
+1. Clear all bluetooth devices from OS by opening bluetooth settings, finding any CircuitPython device and removing/forgetting it.
+1. Clear all bluetooth devices from Chrome by visiting chrome://bluetooth-internals/#devices
+1. Click the Start Scan
+1. **[TODO]** The next step doesn't currently work in Chrome
+1. For each device starting with CIRCUITPY:
    - Click Inspect
    - Click Forget
 
@@ -13,33 +13,40 @@ These should be tested in each workflow
 
 ## UI Testing
 1. Load Web Page
-2. The connection dialog should be displayed.
-3. Click outside of box and the dialog should disappear
-4. Try typing in the Code Editor
-5.
+1. The connection dialog should be displayed.
+1. Click outside of box and the dialog should disappear
+1. Try typing code in the Code Editor
+1. Click **Save As** to save the file
+1. Connect using whichever method works for your board
+1. Save the file as "test.py" by typing it the box at the bottom and clicking **Save**
 
 ### File Ops
+1. Follow the UI Testing to create a new file named "test.py"
 1. Click Open
-2. Create a new folder with the **+ Folder button**
-3. Rename the folder using the **Rename button**
-4. Enter into the folder by selecting the folder and clicking **Open**
-5. Folder Renaming/Moving is not currently supported by the FS API, so an error should appear in the console, but control should return to the user.
-6. Enter into the folder
-To Test:
-Create File
-Rename File
-Move File
-Upload File
+1. Create a new folder named "testfolder" with the **+ Folder button**
+1. Rename the folder using the **Rename button**
+1. Enter into the folder by selecting the folder and clicking **Open**
+1. Folder Renaming/Moving is not currently supported by the FS API, so an error should appear in the console, but control should return to the user.
+1. Enter into the "testfolder" folder by selecting it and clicking the Open Button
+1. Double-click .. to go back up a directory
+1. Select the "test.py" file and the using **Rename**, change it to "testfile.py"
+1. Select "testfile.py" and click the **Move** button
+1. Select "testfolder" as the location to move the file and click **Move**
+1. The file should be moved and the new folder and the folder is entered into automatically
+1. Select testfile.py and click **Download**
+1. Click **Upload** and select the file you just downloaded
+1. It should ask if you want to overwrite the file. Select Yes.
+1. Select "testfile.py" press "Delete"
+1. Upload the file again
+
+To Add for Testing:
 Upload Folder
 Download Selected File
 Download Current Folder (Root)
 Download Current Folder (Subfolder)
 Download Selected Folder
-Delete File
 Delete Folder
 Open File
-Entering Folder by dbl clicking,
-Entering Folder by selecting and Pressing Open/Save
 Buttons Changing when selecting different things
 
 
