@@ -9,6 +9,7 @@
    - Click Forget
 
 # All Workflows
+These should be tested in each workflow
 
 ## UI Testing
 1. Load Web Page
@@ -16,6 +17,31 @@
 3. Click outside of box and the dialog should disappear
 4. Try typing in the Code Editor
 5.
+
+### File Ops
+1. Click Open
+2. Create a new folder with the **+ Folder button**
+3. Rename the folder using the **Rename button**
+4. Enter into the folder by selecting the folder and clicking **Open**
+5. Folder Renaming/Moving is not currently supported by the FS API, so an error should appear in the console, but control should return to the user.
+6. Enter into the folder
+To Test:
+Create File
+Rename File
+Move File
+Upload File
+Upload Folder
+Download Selected File
+Download Current Folder (Root)
+Download Current Folder (Subfolder)
+Download Selected Folder
+Delete File
+Delete Folder
+Open File
+Entering Folder by dbl clicking,
+Entering Folder by selecting and Pressing Open/Save
+Buttons Changing when selecting different things
+
 
 # Bluetooth Workflow Testing
 
@@ -77,6 +103,30 @@ Devices with built-in USB use the FileSystem API.
 16. Click **disconnect** and the device should disconnect
 17. Click **connect**, then **USB**, then **Connect to Device**, then **Use &lt;location&gt;**
 18. The device should connect again
+
+### File Ops over FileSystem API
+1. Click Open
+2. Create a new folder with the **+ Folder button**
+3. Rename the folder using the **Rename button**
+4. Enter into the folder by selecting the folder and clicking **Open**
+5. Folder Renaming/Moving is not currently supported by the FS API, so an error should appear in the console, but control should return to the user.
+6. Enter into the folder
+To Test:
+Create File
+Rename File
+Move File
+Upload File
+Upload Folder
+Download Selected File
+Download Current Folder (Root)
+Download Current Folder (Subfolder)
+Download Selected Folder
+Delete File
+Delete Folder
+Open File
+Entering Folder by dbl clicking,
+Entering Folder by selecting and Pressing Open/Save
+Buttons Changing when selecting different things
 
 ## Device without Built-in USB
 
