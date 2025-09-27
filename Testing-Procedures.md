@@ -38,17 +38,23 @@ These should be tested in each workflow
 1. It should ask if you want to overwrite the file. Select Yes.
 1. Select "testfile.py" press "Delete"
 1. Upload the file again
-
-To Add for Testing:
-Upload Folder
-Download Current Folder (Root)
-Download Current Folder (Subfolder)
-Download Selected Folder
-Delete Folder
-Open File
-Selecting Multiple Items
-Buttons Changing when selecting different things
-
+1. Go up a directory
+1. Select Testfolder
+1. Click Download and it should download a file named Testfolder.zip with the contents of the folder inside of a subfolder as a zip file
+1. Unzip the file and check its contents and ensure it has a valid file that matches the contents of the code you typed. Keep the folder which will be used in an upcoming step.
+1. Select Testfolder in the editor and delete it
+1. Select Upload, Upload Folders, and choose the Testfolder you unzipped
+1. Check that Testfolder contains the correct contents
+1. Enter into Testfolder
+1. Without selecting anything, press download
+1. It should download a zip file named Testfolder.zip with the contents at the root of the zip file
+1. Go back up a directory and do the same thing at the root of the drive
+1. Reload the browser and Select Open
+1. Choose Testfile.py and it should load the contnts of the file into the editor
+1. Click Open once more and select an item. While holding shift, select another item and everything in that range should be selected.
+1. Hold Ctrl/Command and click on another item and just that item should be selected or deselected.
+1. Let go of any modifier keys and select something else not already selected and everything else should be deselected
+1. Check that when no item is selected, the Delete, Rename, and Move buttons are grayed out.
 
 # Bluetooth Workflow Testing
 
