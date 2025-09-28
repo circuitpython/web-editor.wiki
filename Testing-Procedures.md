@@ -71,13 +71,6 @@ These should be tested in each workflow
 10. Click Reconnect
 11. The device should connect again
 
-## File Operations Testing
-1. Click Open
-2. Create a new folder with the **+ Folder button**
-3. Rename the folder using the **Rename button**
-4. Enter into the folder by selecting the folder and clicking **Open**
-
-
 # Web Workflow Testing
 
 ## Connection from Website
@@ -87,8 +80,6 @@ These should be tested in each workflow
 4. Click **WiFi**
 
 ## Connection from Device
-
-## File Operations Testing
 
 # USB Workflow
 
@@ -117,30 +108,6 @@ Devices with built-in USB use the FileSystem API.
 17. Click **connect**, then **USB**, then **Connect to Device**, then **Use &lt;location&gt;**
 18. The device should connect again
 
-### File Ops over FileSystem API
-1. Click Open
-2. Create a new folder with the **+ Folder button**
-3. Rename the folder using the **Rename button**
-4. Enter into the folder by selecting the folder and clicking **Open**
-5. Folder Renaming/Moving is not currently supported by the FS API, so an error should appear in the console, but control should return to the user.
-6. Enter into the folder
-To Test:
-Create File
-Rename File
-Move File
-Upload File
-Upload Folder
-Download Selected File
-Download Current Folder (Root)
-Download Current Folder (Subfolder)
-Download Selected Folder
-Delete File
-Delete Folder
-Open File
-Entering Folder by dbl clicking,
-Entering Folder by selecting and Pressing Open/Save
-Buttons Changing when selecting different things
-
 ## Device without Built-in USB
 
 Use a device such as the ESP32 or ESP32-C6
@@ -162,7 +129,5 @@ Devices without built-in USB use serial to send/receive files.
 12. Click **disconnect** and the device should disconnect
 13. Click **connect**, then **USB**, then **Connect to Device**
 14. The device should connect again
-
-## File Ops
 
 ## Serial
