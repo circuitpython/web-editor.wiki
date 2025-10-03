@@ -16,11 +16,24 @@ These should be tested in each workflow
 1. The connection dialog should be displayed.
 1. Click outside of box and the dialog should disappear
 1. Try typing code in the Code Editor
-1. Click **Save As** to save the file
+1. Click **Save As** to save the file.
 1. Connect using whichever method works for your board
 1. Save the file as "test.py" by typing it the box at the bottom and clicking **Save**
+1. This file will be used for testing **File Ops** later on down.
+1. With the board connected, click the info button in the bottom right corner of the screen.
+1. A dialog should pop up with info about the board.
+1. Close the dialog
+1. Slick the Editor and Serial Buttons in the bottom right corner.
+1. The possible states should be:
+   - Editor Only
+   - Serial Only
+   - Both appear side-by-side
+1. With both showing, resize the divider.
+1. The panes should resize properly
+1. Try resizing the window
+1. The panes should still adjust properly.
 
-### File Ops
+## File Ops
 1. Follow the UI Testing to create a new file named "test.py"
 1. Click Open
 1. Create a new folder named "testfolder" with the **+ Folder button**
