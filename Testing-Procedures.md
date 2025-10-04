@@ -69,20 +69,27 @@ These should be tested in each workflow
 1. Let go of any modifier keys and select something else not already selected and everything else should be deselected
 1. Check that when no item is selected, the Delete, Rename, and Move buttons are grayed out.
 
+## Serial
+1. Once you are connected, enter a program into the editor with output such and printing a string and click "Save + Run".
+1. You should see the output in the serial window.
+1. Click on the serial window and press Ctrl+C for the REPL.
+1. Enter some commands and run them.
+1. While entering a command, try pressing backspace to delete some of the text you typed
+
 # Bluetooth Workflow Testing
 
 ## Connection
 1. Make sure the bluetooth device is in Bluetooth mode by pressing reset while the neopixel flashes blue.
-2. Start with a clean page load.
-3. If the connection dialog is not shown, click connect.
-4. Click **Bluetooth**
-5. Click Request Bluetooth Device
-6. The device should connect and the connect dialog dismissed
-7. Make sure the connect button changes to disconnect
-8. Click disconnect and the device should disconnect
-9. Click connect, then Bluetooth
-10. Click Reconnect
-11. The device should connect again
+1. Start with a clean page load.
+1. If the connection dialog is not shown, click connect.
+1. Click **Bluetooth**
+1. Click Request Bluetooth Device
+1. The device should connect and the connect dialog dismissed
+1. Make sure the connect button changes to disconnect
+1. Click disconnect and the device should disconnect
+1. Click connect, then Bluetooth
+1. Click Reconnect
+1. The device should connect again
 
 # Web Workflow Testing
 
@@ -110,23 +117,23 @@ Use a device such as the ESP32-S2 or ESP32-S3
 Devices with built-in USB use the FileSystem API.
 
 1. Make sure the USB device is connected and running CircuitPython.
-2. Start with a clean page load.
-3. If the connection dialog is not shown, click connect.
-4. Click **USB**
-5. Click **Connect to Device**
-6. Click off the window or hit cancel
-7. An error should appear that no Serial Port was selected.
-8. Click Click **Connect to Device** again
-9. This time, select the serial port of the device you want to test and click **Connect**
-10. If you have previously selected a folder on a device, there will be a button that says something like "Use CIRCUITPY"
-11. Click **Select a Different Folder**
-12. Select the root of the device and click Select or OK
-13. Click the **Use &lt;location&gt;** button
-14. The dialog should automatically be dismissed
-15. Make sure the connect button changes to disconnect
-16. Click **disconnect** and the device should disconnect
-17. Click **connect**, then **USB**, then **Connect to Device**, then **Use &lt;location&gt;**
-18. The device should connect again
+1. Start with a clean page load.
+1. If the connection dialog is not shown, click connect.
+1. Click **USB**
+1. Click **Connect to Device**
+1. Click off the window or hit cancel
+1. An error should appear that no Serial Port was selected.
+1. Click Click **Connect to Device** again
+1. This time, select the serial port of the device you want to test and click **Connect**
+1. If you have previously selected a folder on a device, there will be a button that says something like "Use CIRCUITPY"
+1. Click **Select a Different Folder**
+1. Select the root of the device and click Select or OK
+1. Click the **Use &lt;location&gt;** button
+1. The dialog should automatically be dismissed
+1. Make sure the connect button changes to disconnect
+1. Click **disconnect** and the device should disconnect
+1. Click **connect**, then **USB**, then **Connect to Device**, then **Use &lt;location&gt;**
+1. The device should connect again
 
 ## Device without Built-in USB
 
@@ -136,18 +143,16 @@ Use a device such as the ESP32 or ESP32-C6
 Devices without built-in USB use serial to send/receive files.
 
 1. Make sure the USB device is connected and running CircuitPython.
-2. Start with a clean page load.
-3. If the connection dialog is not shown, click connect.
-4. Click **USB**
-5. Click **Connect to Device**
-6. Click off the window or hit cancel
-7. An error should appear that no Serial Port was selected.
-8. Click Click **Connect to Device** again
-9. This time, select the serial port of the device you want to test and click **Connect**
-10. The dialog should automatically be dismissed
-11. Make sure the connect button changes to disconnect
-12. Click **disconnect** and the device should disconnect
-13. Click **connect**, then **USB**, then **Connect to Device**
-14. The device should connect again
-
-## Serial
+1. Start with a clean page load.
+1. If the connection dialog is not shown, click connect.
+1. Click **USB**
+1. Click **Connect to Device**
+1. Click off the window or hit cancel
+1. An error should appear that no Serial Port was selected.
+1. Click Click **Connect to Device** again
+1. This time, select the serial port of the device you want to test and click **Connect**
+1. The dialog should automatically be dismissed
+1. Make sure the connect button changes to disconnect
+1. Click **disconnect** and the device should disconnect
+1. Click **connect**, then **USB**, then **Connect to Device**
+1. The device should connect again
