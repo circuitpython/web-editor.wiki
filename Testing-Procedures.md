@@ -88,11 +88,18 @@ These should be tested in each workflow
 
 ## Connection from Website
 1. Make sure the web workflow device is set up to connect (see [Learn Guide](https://learn.adafruit.com/getting-started-with-web-workflow-using-the-code-editor/device-setup)).
-2. Start with a clean page load.
-3. If the connection dialog is not shown, click connect.
-4. Click **WiFi**
+1. Start with a clean page load.
+1. If the connection dialog is not shown, click connect.
+1. Click **WiFi**
+1. Instructions for connecting from the device should be displayed
 
 ## Connection from Device
+1. Make sure the web workflow device is set up to connect (see [Learn Guide](https://learn.adafruit.com/getting-started-with-web-workflow-using-the-code-editor/device-setup)).
+1. Note that only port 80 is currently working.
+1. Navigate to **http://circuitpython.local/code/** (note the HTTP without the S and the ending slash).
+1. Use the password you assigned in the settings file
+1. The page should load, but appear like it is loading from the device itself.
+1. A Current Device Info Dialog should be displayed with details about the device.
 
 # USB Workflow
 
